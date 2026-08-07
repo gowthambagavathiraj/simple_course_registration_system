@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register a course</title>
+     <style>
+            body {
+                background-color: black;
+                text-align: center; 
+            }
+
+            form {
+                margin:  auto;
+                padding: 20px;
+                width: 400px; 
+                background-color: #fff;
+            }
+
+            input, select, button {
+                width: 90%;
+                padding: 10px;
+                margin: 10px;
+            }
+
+            button {
+                background-color: #4CAF50;
+                color: white; 
+                font-weight: bold;
+                font-size: medium;
+                cursor: pointer; 
+            }
+
+            button:hover {
+                background-color: #104212; 
+            }
+        
+        </style>
+</head>
+<body>
+    <h1 style="color:rgb(32, 42, 177);">Start with Your Favorite Course</h1>
+    <form action="http://localhost:8080/courses/register" method="post">
+        <label for="name">Enter your name</label><br>
+        <input type="text" name="name"><br><br>
+
+         <label for="email">Enter your Email</label><br>
+        <input type="email" name="email_id"><br><br>
+   
+         <label for="Course">Enter your favorite Course</label><br>
+      
+            <select id="course"name="Course_name">
+                <option value="Python using ML">Python using ML</option>
+                 <option value="Ready Made Skill">Ready Made Skill</option>
+                  <option value="Artificial Intelligence(AI)">Artificial Intelligence(AI)</option>
+                   <option value="AI Agent">AI Agent</option>
+            </select>
+        
+        <br><br>
+        <button>Submit</button>
+        </select>
+    </form>    
+    </form>    
+  
+</body>
+</html>

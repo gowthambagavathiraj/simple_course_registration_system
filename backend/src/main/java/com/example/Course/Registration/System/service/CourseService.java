@@ -1,0 +1,31 @@
+package com.example.Course.Registration.System.service;
+
+import com.example.Course.Registration.System.model.Course;
+import com.example.Course.Registration.System.model.CourseRegistry;
+import com.example.Course.Registration.System.repository.CourseRegistryRepo;
+import com.example.Course.Registration.System.repository.CourseRepo;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import java.util.List;
+
+@Service
+public class CourseService {
+    @Autowired
+    CourseRepo courseRepo;
+    @Autowired
+    CourseRegistryRepo courseRegistryRepo;
+    public  List<CourseRegistry> enrolledstudent() {
+    return courseRegistryRepo.findAll();
+    }
+
+    public List<Course> availcoures() {
+    return courseRepo.findAll();
+
+    }
+
+    public void registercourse(String name,String email_id, String Course_name) {
+    CourseRegistry courseRegistry=new CourseRegistry(name,email_id,Course_name);
+    courseRegistryRepo.save(courseRegistry);
+    }
+}
